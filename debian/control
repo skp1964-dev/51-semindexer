@@ -1,0 +1,22 @@
+Source: sem-index
+Section: utils
+Priority: optional
+Maintainer: skp1964-dev <294555602+skp1964-dev@users.noreply.github.com>
+Build-Depends: debhelper-compat (= 13), dh-python, python3-all, python3-build, python3-setuptools, python3-numpy
+Standards-Version: 4.7.0
+Rules-Requires-Root: no
+Homepage: https://github.com/skp1964-dev/51-semindexer
+
+Package: sem-index
+Architecture: all
+Depends: ${python3:Depends}, ${misc:Depends}, poppler-utils, pandoc
+Recommends: ollama
+Suggests: python3-pip
+Description: Full + semantic index for books and documents
+ sem-index builds a citation-first index over every book (PDF/EPUB) and
+ document (Markdown/TXT/RST) in a folder tree: extracted text, full-text
+ FTS5 search, semantic embeddings via ollama, and hybrid ranking.
+ .
+ It provides the sem-index command with build/index/embed/search/list/stats
+ subcommands. Outputs (text/, catalog.json, chunks.db, vectors.db) are
+ derived data and can be safely deleted and rebuilt.
